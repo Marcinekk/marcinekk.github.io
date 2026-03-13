@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl" class="h-full">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Portfolio</title>
+		<meta name="description" content="Portfolio — projekty, umiejętności i kontakt." />
+		<meta name="color-scheme" content="dark light" />
+		<script>
+			(() => {
+				const key = "portfolio-theme";
+				const saved = localStorage.getItem(key);
+				const theme =
+					saved === "light" || saved === "dark"
+						? saved
+						: window.matchMedia?.("(prefers-color-scheme: dark)")?.matches
+							? "dark"
+							: "light";
+				document.documentElement.classList.toggle("dark", theme === "dark");
+			})();
+		</script>
+		<script type="module" crossorigin src="/assets/index-3zphEoAY.js"></script>
+		<link rel="stylesheet" crossorigin href="/assets/index-DnvEXnl0.css">
+	</head>
+	<body class="h-full antialiased select-none">
+		<div id="app" class="h-full"></div>
+	</body>
+</html>
